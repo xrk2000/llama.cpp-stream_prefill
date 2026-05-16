@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(MSYS_NO_PATHCONV=1 wsl ls /mnt/d/codes/llama.cpp/include/)",
+      "Bash(MSYS_NO_PATHCONV=1 wsl bash -c 'cd /mnt/d/codes/llama.cpp && g++ -std=c++17 -Wall -Wextra -I include -I src -I ggml/include -c src/llama-prefill.cpp -o /tmp/llama-prefill.o 2>&1; echo \"Exit: $?\"')",
+      "Bash(MSYS_NO_PATHCONV=1 wsl --install -d Ubuntu)"
+    ]
+  }
+}
